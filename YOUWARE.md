@@ -52,6 +52,12 @@ project-root/
 - **Run Dev**: `npm run dev`
 - **Build**: `npm run build`
 
+## Version Control
+
+- **Remote**: `origin` → `https://github.com/Ivor-NCUT/fancy_event.git` (branch `main`)
+- **Tracked**: frontend source only (`src/`, configs, `public/`); `dist/`, `backend/`, `node_modules/`, `chat/` are gitignored
+- **Push**: requires a GitHub PAT (fine-grained, Contents read/write on `fancy_event`) supplied at push time; sandbox has no stored git credentials
+
 ## Design Principles
 
 - **Modern & Clean**: Minimalist aesthetic with focus on content.
