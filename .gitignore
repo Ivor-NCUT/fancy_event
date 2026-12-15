@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Backend (not pushed)
+backend/
+
+# Platform / misc
+.edgespark/
+chat/
+TO-DO.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
